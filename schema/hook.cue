@@ -6,7 +6,7 @@ import "github.com/opencharly/spec/schema"
 #Hook: {
 	// What the script does.
 	description!: schema.#Text
-	// The path of the script in the repository (D-KIND-6).
+	// The path of the script in the project (D-HOOK-1).
 	location!: schema.#RelPath
 	// When the harness runs the script. For a script with `wire: false`, the event of the hook that calls it.
 	event!: or(_hookEventWord)

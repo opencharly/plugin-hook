@@ -1,7 +1,7 @@
 // Package hook serves the kind `hook`: a script a harness runs on an event.
 //
 // Core calls NewServer in its own process for the copy its binary carries, and cmd/serve starts the
-// same server as a process of its own (D-CORE-4, D-PROTO-3).
+// same server as a process of its own.
 package hook
 
 import (
